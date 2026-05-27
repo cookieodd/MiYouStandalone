@@ -73,3 +73,5 @@
 - **作者**：cookieodd
 - **GitHub**：[@cookieodd](https://github.com/cookieodd)
 - **Telegram**：[@cookieodd](https://t.me/cookieodd)
+
+- 能不能开发一下摇晃隐藏和摇晃显示
